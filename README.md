@@ -20,16 +20,9 @@ Your documents stay on your phone.
 
 ## Screenshots
 
-<div align="center">
-
-<img src=".github/assets/screenshot-desktop.png" alt="DocFlow preview card with main features" width="760" />
-
-<div align="center">
-<img src=".github/assets/screenshot-phone.png" alt="DocFlow phone preview card" width="300" />
-</div>
-
-
-</div>
+| DocFlow | DocFlow phone |
+| :---: | :---: |
+| <img src=".github/assets/screenshot-desktop.png" alt="DocFlow preview card with main features" width="760" /> | <img src=".github/assets/screenshot-phone.png" alt="DocFlow phone preview card" width="300" /> |
 
 ## Features
 
