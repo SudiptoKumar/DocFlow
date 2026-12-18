@@ -1,33 +1,104 @@
-# DocFlow Android
+<div align="center">
 
-Native Android/Kotlin + Jetpack Compose conversion of the supplied DocFlow web app.
+<img src=".github/assets/logo.png" alt="DocFlow logo" width="128" height="128" />
 
-The project uses Android Gradle Plugin 9.4 with AGP's built-in Kotlin support. The separate `org.jetbrains.kotlin.android` plugin is intentionally not applied because AGP 9+ provides Kotlin natively.
+# DocFlow
 
-## What is included
+**Write, convert and read documents on Android — all local.**
 
-- Native Kotlin + Jetpack Compose UI
-- Markdown editor with autosave
-- Rich Markdown preview in an Android WebView
-- HTML input/preview mode support
-- Markdown normalization/formatter
-- PDF text extraction using PdfBox-Android
-- Scanned PDF OCR using ML Kit + Android PdfRenderer
-- DOCX import using the OpenXML document XML
-- DOCX export
-- PDF export
-- HTML / Markdown / plain-text export
-- Copy content
-- Android Text-to-Speech read aloud
-- Haptic feedback
-- Version snapshots and line-based diff/restore
-- Find & replace
-- LaTeX insertion
-- Markdown table builder
-- Zen mode
-- Document outline / mind-map style heading view
-- DuoFlow English + Bangla mixing, validation, interwoven and side-by-side modes
-- GitHub Actions APK build
+A native Android document studio: Markdown editor with rich preview, PDF and
+DOCX import, scanned-PDF OCR, export to PDF/DOCX/HTML, and read-aloud.
+Your documents stay on your phone.
+
+[![Android](https://img.shields.io/badge/Android-Kotlin%20%2B%20Compose-3DDC84?style=for-the-badge&logo=android&logoColor=white)](#build-locally)
+[![Local first](https://img.shields.io/badge/Local-first-0f766e?style=for-the-badge)](#privacy-and-safety)
+[![CI](https://img.shields.io/github/actions/workflow/status/SudiptoKumar/DocFlow/build-apk.yml?style=for-the-badge&label=APK%20build)](https://github.com/SudiptoKumar/DocFlow/actions)
+
+[Download APK builds](https://github.com/SudiptoKumar/DocFlow/actions) · [Releases](https://github.com/SudiptoKumar/DocFlow/releases)
+
+</div>
+
+## Screenshots
+
+<div align="center">
+
+<img src=".github/assets/screenshot-desktop.png" alt="DocFlow preview card with main features" width="760" />
+
+| Phone preview |
+| :---: |
+| <img src=".github/assets/screenshot-phone.png" alt="DocFlow phone preview card" width="300" /> |
+
+</div>
+
+## Features
+
+| Feature | What it does |
+| --- | --- |
+| Markdown editor | Native editor with autosave and rich preview |
+| HTML mode | HTML input and preview |
+| PDF import | Text extraction with PdfBox-Android |
+| Scanned PDF OCR | ML Kit OCR with Android PdfRenderer |
+| DOCX | Import and export Word documents |
+| Export | PDF, DOCX, HTML, Markdown and plain text |
+| Read aloud | Android Text-to-Speech |
+| Snapshots | Version history with line-based diff and restore |
+| Find and replace | Search inside the document |
+| LaTeX and tables | Insert math and build Markdown tables |
+| Zen mode | Distraction-free writing |
+| Outline | Heading outline / mind-map style view |
+| DuoFlow | English + Bangla mixing, validation, interwoven and side-by-side modes |
+
+## How it works
+
+1. **Open or create** a document — Markdown, HTML, PDF or DOCX.
+2. **Edit** with autosave, snapshots and find-and-replace.
+3. **Preview** rich Markdown, including Mermaid and KaTeX in the preview.
+4. **Export or listen** — PDF/DOCX/HTML export, copy, or read aloud.
+
+## Privacy and safety
+
+- The document engine is local. No account or cloud service is required for
+  editing, import, preview, OCR or export.
+- Files stay on the device unless you export or share them yourself.
+
+## Tech stack
+
+| Layer | Technology |
+| --- | --- |
+| Language | Kotlin |
+| UI | Jetpack Compose |
+| PDF | PdfBox-Android, Android PdfRenderer |
+| OCR | ML Kit |
+| Build | Android Gradle Plugin 9.4, JDK 17, API 37 SDK |
+| CI | GitHub Actions APK build and unit tests |
+
+## Build locally
+
+Use Android Studio with JDK 17 and an Android SDK that supports API 37.
+
+```bash
+gradle :app:assembleDebug
+```
+
+APK output: `app/build/outputs/apk/debug/app-debug.apk`
+
+## Project structure
+
+```text
+app/        Android app source (editor, engines, export, theme)
+.github/    APK build workflow and README assets
+docs/       Documentation
+```
+
+## Author
+
+**Sudipto Kumar (Karn)**
+
+[Portfolio](https://sudiptokumar.vercel.app) · [GitHub](https://github.com/SudiptoKumar) · [LinkedIn](https://www.linkedin.com/in/sudipto-kumar) · [Support](https://buymeacoffee.com/sudiptokumar)
+
+---
+
+## Developer notes
 
 ## Native parity notes
 
