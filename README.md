@@ -24,29 +24,29 @@ Your documents stay on your phone.
 
 <img src=".github/assets/screenshot-desktop.png" alt="DocFlow preview card with main features" width="760" />
 
-| Phone preview |
-| :---: |
-| <img src=".github/assets/screenshot-phone.png" alt="DocFlow phone preview card" width="300" /> |
+<div align="center">
+<img src=".github/assets/screenshot-phone.png" alt="DocFlow phone preview card" width="300" />
+</div>
+
 
 </div>
 
 ## Features
 
-| Feature | What it does |
-| --- | --- |
-| Markdown editor | Native editor with autosave and rich preview |
-| HTML mode | HTML input and preview |
-| PDF import | Text extraction with PdfBox-Android |
-| Scanned PDF OCR | ML Kit OCR with Android PdfRenderer |
-| DOCX | Import and export Word documents |
-| Export | PDF, DOCX, HTML, Markdown and plain text |
-| Read aloud | Android Text-to-Speech |
-| Snapshots | Version history with line-based diff and restore |
-| Find and replace | Search inside the document |
-| LaTeX and tables | Insert math and build Markdown tables |
-| Zen mode | Distraction-free writing |
-| Outline | Heading outline / mind-map style view |
-| DuoFlow | English + Bangla mixing, validation, interwoven and side-by-side modes |
+- **Markdown editor** — Native editor with autosave and rich preview
+- **HTML mode** — HTML input and preview
+- **PDF import** — Text extraction with PdfBox-Android
+- **Scanned PDF OCR** — ML Kit OCR with Android PdfRenderer
+- **DOCX** — Import and export Word documents
+- **Export** — PDF, DOCX, HTML, Markdown and plain text
+- **Read aloud** — Android Text-to-Speech
+- **Snapshots** — Version history with line-based diff and restore
+- **Find and replace** — Search inside the document
+- **LaTeX and tables** — Insert math and build Markdown tables
+- **Zen mode** — Distraction-free writing
+- **Outline** — Heading outline / mind-map style view
+- **DuoFlow** — English + Bangla mixing, validation, interwoven and side-by-side modes
+
 
 ## How it works
 
@@ -63,14 +63,13 @@ Your documents stay on your phone.
 
 ## Tech stack
 
-| Layer | Technology |
-| --- | --- |
-| Language | Kotlin |
-| UI | Jetpack Compose |
-| PDF | PdfBox-Android, Android PdfRenderer |
-| OCR | ML Kit |
-| Build | Android Gradle Plugin 9.4, JDK 17, API 37 SDK |
-| CI | GitHub Actions APK build and unit tests |
+- **Language** — Kotlin
+- **UI** — Jetpack Compose
+- **PDF** — PdfBox-Android, Android PdfRenderer
+- **OCR** — ML Kit
+- **Build** — Android Gradle Plugin 9.4, JDK 17, API 37 SDK
+- **CI** — GitHub Actions APK build and unit tests
+
 
 ## Build locally
 
